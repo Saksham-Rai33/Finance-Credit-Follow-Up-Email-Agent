@@ -1,0 +1,9 @@
+invoice_no,client_name,contact_person,contact_email,amount,currency,due_date,follow_up_count
+INV-2026-001,Rajesh Enterprises,Mr. Rajesh Kumar,rajesh@example.com,45000,INR,2026-05-10,0
+INV-2026-002,Kapoor & Sons,Mr. Arjun Kapoor,arjun@kapoor.com,120000,INR,2026-05-03,1
+INV-2026-003,Mehra Logistics,Ms. Priya Mehra,priya@mehralog.com,78500,INR,2026-04-26,2
+INV-2026-004,Sharma Tech,Mr. Vivek Sharma,vivek@sharmatech.com,230000,INR,2026-04-18,3
+INV-2026-005,Gupta Chemicals,Mr. Rohan Gupta,rohan@guptachem.com,55000,INR,2026-04-09,4
+INV-2026-006,NovaBuild Ltd,Ms. Ananya Singh,ananya@novabuild.com,92000,INR,2026-05-20,0
+INV-2026-007,Patel Exports,Mr. Kiran Patel,kiran@patelexports.com,310000,INR,2026-04-15,3
+INV-2026-008,Iyer Associates,Dr. Ramesh Iyer,ramesh@iyerassoc.com,67000,INR,2026-05-05,1
